@@ -1,0 +1,11 @@
+JAI EKTA SANGH — LIVE-READY WEBSITE
+
+1. ZIP extract karein.
+2. Extract hone par jo folder khule uske andar index.html aur assets folder dikhna chahiye.
+3. Netlify Drop par sign in karein: https://app.netlify.com/drop
+4. Extracted website folder ko page par drag-and-drop karein.
+5. Publish hone par .netlify.app link milega. Link ko kholkar mobile aur computer par test karein.
+
+GitHub par bhi upload kar sakte hain, lekin is quick deployment ke liye Netlify Drop aasaan hai.
+
+Public karne se pehle office address, phone, email aur logo check karein. Is starter site mein forms/donations server par save nahi hote; donation QR/bank details shamil nahi hain. Password/OTP kisi ke saath share na karein.

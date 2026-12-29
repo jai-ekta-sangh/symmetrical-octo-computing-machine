@@ -1,0 +1,13 @@
+JAI EKTA SANGH — FREE WEBSITE
+
+Website ko muft live karne ke steps:
+1. ZIP ko computer par Extract karein.
+2. Extract kiye gaye folder ko kholen; uske andar index.html file honi chahiye.
+3. Parent/guardian ya authorized adult apne email se Netlify par sign in karein.
+4. https://app.netlify.com/drop kholen.
+5. Is folder ko Drop area me drag-and-drop karein.
+6. Publish hone ke baad milne wala .netlify.app link copy karein.
+
+Kisi ko paise dena zaroori nahi. Netlify Free plan par free subdomain milta hai; plan ke usage limits ho sakte hain.
+
+Safety: Password, OTP, bank PIN, ya account recovery code kisi ko na dein. Donation QR/account details is site me public nahi hain. Is website me abhi online membership/application data server par save nahi hota. Public hone se pehle address, phone, email aur all content check karein.
